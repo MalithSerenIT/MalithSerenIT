@@ -70,20 +70,20 @@
 - **Tested**: pytest with isolated, transaction-rolled-back database tests
 
 ---
+
 ### 👾 Pac-Man Eating My Commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MalithSerenIT/MalithSerenIT/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man eating my contributions" src="https://raw.githubusercontent.com/MalithSerenIT/MalithSerenIT/output/pacman-contribution-graph.svg">
 </picture>
 
----
 
-
-
+<!--
 ### 🤝 Connect
 
-<!-- Replace the # links with your own -->
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
 [![Company](https://img.shields.io/badge/Seren_IT_Services-111111?style=for-the-badge&logoColor=white)](#)
+-->
