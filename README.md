@@ -71,7 +71,7 @@
 
 ---
 
-### 👾 Pac-Man Eating My Commits
+### 👾 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MalithSerenIT/MalithSerenIT/output/pacman-contribution-graph-dark.svg">
